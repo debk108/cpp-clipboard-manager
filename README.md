@@ -1,0 +1,1 @@
+# cpp-clipboard-manager
